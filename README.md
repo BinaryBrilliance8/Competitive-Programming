@@ -134,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/BinaryBrilliance8/Competitive-Programming/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/BinaryBrilliance8/Competitive-Programming/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/BinaryBrilliance8/Competitive-Programming/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3884-first-matching-character-from-both-ends](https://github.com/BinaryBrilliance8/Competitive-Programming/tree/master/3884-first-matching-character-from-both-ends) |
 ## Hash Table
 |  |
 | ------- |
@@ -465,6 +466,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1793-maximum-score-of-a-good-subarray](https://github.com/BinaryBrilliance8/Competitive-Programming/tree/master/1793-maximum-score-of-a-good-subarray) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/BinaryBrilliance8/Competitive-Programming/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/BinaryBrilliance8/Competitive-Programming/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
+| [3884-first-matching-character-from-both-ends](https://github.com/BinaryBrilliance8/Competitive-Programming/tree/master/3884-first-matching-character-from-both-ends) |
 ## Enumeration
 |  |
 | ------- |
